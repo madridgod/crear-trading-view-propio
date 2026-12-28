@@ -12,17 +12,27 @@ node src/build.js
 
 Crea `mi-terminal.html`, un único archivo que se abre en el navegador. No se guarda en el repositorio porque se genera.
 
+## Dibujar
+
+Elige una herramienta y haz dos clics, o arrastra. Pulsa un dibujo para moverlo o cambiar sus extremos.
+`Supr` borra, `Ctrl+Z` deshace, `Esc` cancela y doble clic edita un texto. Se guardan por símbolo en el navegador.
+
 ## Archivos
 
 - `src/index.html`: la aplicación
 - `src/lightweight-charts.js`: librería de gráficos de TradingView 5.4.0 (Apache 2.0)
-- `src/build.js`: une ambos en `mi-terminal.html`
-- `test/simulado.js`: pruebas con datos simulados; necesita Playwright
+- `src/dibujos.js`: herramientas de dibujo
+- `src/build.js`: une todo en `mi-terminal.html`
+- `test/`: pruebas con datos simulados; necesitan Playwright
 
 ```bash
 node test/simulado.js
 ```
 
+```bash
+node test/dibujos.js
+```
+
 ## Pendiente
 
-Dibujos, alertas por Telegram, backtesting y acciones.
+Alertas por Telegram, backtesting y acciones.
